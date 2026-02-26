@@ -1,0 +1,27 @@
+/* badge styles */
+.badge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: var(--text);
+}
+
+.badge-status {
+  background-color: #e0e0e0;
+  color: #333;
+}
+.badge-status.present {
+  background-color: #28a745;
+  color: #fff;
+}
+.badge-status.absent {
+  background-color: #888;
+  color: #fff;
+}
+
+.badge-top {
+  background-color: #ffc107;
+  color: #222;
+}

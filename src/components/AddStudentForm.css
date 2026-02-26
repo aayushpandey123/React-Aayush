@@ -1,0 +1,27 @@
+/* add form styles */
+.add-form {
+  border: 1px solid var(--input-border);
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--card-bg);
+  max-width: 400px;
+  margin: 0 auto 24px;
+  color: var(--text);
+}
+
+.add-form .error {
+  color: #cc0000;
+  margin-top: -8px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.add-form .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.add-form .form-actions .btn {
+  margin-left: 8px;
+}

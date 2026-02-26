@@ -1,0 +1,45 @@
+/* card styles */
+.student-card {
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--card-bg);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s;
+  color: var(--text);
+}
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.course,
+.grade {
+  margin: 8px 0;
+  color: var(--text);
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.actions > .btn {
+  margin-left: 8px;
+}

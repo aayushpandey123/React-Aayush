@@ -1,0 +1,31 @@
+/* row layout for list view */
+.student-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 2fr;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--card-border);
+  color: var(--text);
+}
+.student-row:last-child {
+  border-bottom: none;
+}
+
+.row-name {
+  font-weight: 500;
+}
+
+.row-course,
+.row-grade,
+.row-status {
+  text-align: center;
+}
+
+.row-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.row-actions .btn {
+  margin-left: 8px;
+}
